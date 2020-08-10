@@ -13,11 +13,6 @@
 
 - 포멧 : `{prefix}: {변경 내용} (#{github 이슈번호})`
 - 예시 : `feat: Dropbox 컨텐츠 연동 (#130)`
-
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/78b53926-ddb5-42e8-96b3-2569a4426359/_2020-08-09__12.33.59.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/78b53926-ddb5-42e8-96b3-2569a4426359/_2020-08-09__12.33.59.png)
-
-    [https://github.com/benelog/contents-proxy/pull/28](https://github.com/benelog/contents-proxy/pull/28)
-
 - prefix
     - 기능 추가/수정 : `feat`
     - 오류 수정 : `fix`
